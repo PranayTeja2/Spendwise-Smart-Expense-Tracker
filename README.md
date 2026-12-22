@@ -47,12 +47,10 @@ The following screenshots provide a visual overview of the Spendwise Smart Expen
 
 ### Dashboard Overview
 
-![Spendwise Dashboard](screenshots/dashboard.png)
-
+![Spendwise Dashboard](dashboard.png)
 ### Expense Analysis and Transaction History
 
-![Spendwise Expense Analysis and History](screenshots/expense-history.png)
-
+![Spendwise Expense Analysis and History](expense-history.png)
 ## Project Structure
 
 ```text
