@@ -89,7 +89,7 @@ Spendwise-Smart-Expense-Tracker/
 
 ## Author
 
-**Pranay Teja**
+** Bommagalla Pranay Teja**
 
 B.Sc. Computer Science with Cognitive Systems
 
